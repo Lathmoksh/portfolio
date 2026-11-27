@@ -37,7 +37,7 @@ export const personalInfo = {
   email: "lath.kesavlath.kesav@gmail.com",
   linkedin: "https://www.linkedin.com/in/moksh-lath-7008b4228/",
   github: "https://github.com/Lathmoksh",
-  resumePath: "/R&D resume.pdf",
+  resumePath: "/Moksh_Lath_Resume.pdf",
   education: {
     degree: "B.Tech in Computer Science and Engineering (AI & ML)",
     college: "JSS Academy of Technical Education, Noida",
