@@ -1,0 +1,186 @@
+%-------------------------
+% Resume in LaTeX
+% Tailored for Forward Deployed AI Engineer Role
+% Candidate: Moksh Lath
+% Compiles cleanly with pdflatex / xelatex / Overleaf
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins for perfect 1-page fit
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.65in}
+\addtolength{\textheight}{1.3in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \small #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Moksh Lath} \\ \vspace{2pt}
+    \textbf{Forward Deployed AI Engineer $\vert$ Backend \& Data Systems $\vert$ Production ML} \\ \vspace{3pt}
+    \small +91 6392115469 $\vert$ 
+    \href{mailto:lath.kesavlath.kesav@gmail.com}{\underline{lath.kesavlath.kesav@gmail.com}} $\vert$ 
+    \href{https://github.com/Lathmoksh}{\underline{github.com/Lathmoksh}} $\vert$ 
+    \href{https://www.linkedin.com/in/moksh-lath-7008b4228/}{\underline{linkedin.com/in/moksh-lath}} $\vert$ 
+    Delhi NCR, India
+\end{center}
+
+%-----------SUMMARY-----------
+\vspace{-8pt}
+\section{Summary}
+\small{
+Forward Deployed AI Engineer (B.Tech CSE, AI \& ML, 8.45 CGPA) specializing in taking machine learning models and data platforms into customer-facing production environments. Experienced in containerized deployments (Docker), enterprise RAG retrieval systems, time-series forecasting, and physical database modeling (PostgreSQL 16). Proven discipline in authoring reproducible deployment runbooks (SOPs), conducting structured Root Cause Analysis (RCA), and reconciling input-to-output data integrity. Backed by an interactive portfolio of verifiable engineering implementations.
+}
+
+%-----------TECHNICAL SKILLS-----------
+\vspace{-4pt}
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AI \& Machine Learning:} Enterprise RAG, Time-Series Forecasting (Prophet, Holt-Winters), PyTorch, TensorFlow, ChromaDB, OpenCV, NLP (FinBERT), Anomaly Detection, Model Quantization \& Latency Optimization \\
+     \textbf{Data Platforms \& Governance:} PostgreSQL 16, Physical Schema Design, Row-Level Security (RLS), Data Dictionaries, Data Validation Suites, Synthetic Data Seeding, Redis In-Memory Cache, SQL Modeling \\
+     \textbf{Backend \& Cloud/DevOps:} Python (FastAPI, Django REST), Docker, Docker Compose, Linux/Shell Scripting, Git, GitHub Actions, REST API Design, Pre-flight Health Probes, JWT Auth \\
+     \textbf{Operational Rigor \& Practices:} Deployment Runbooks (SOPs), Structured Root Cause Analysis (RCA), Acceptance Criteria \& Output Reconciliation, Automated Testing (pytest, 26/26 passing)
+    }}
+\end{itemize}
+
+%-----------PORTFOLIO OF VERIFIABLE WORK-----------
+\vspace{-12pt}
+\section{Portfolio of Verifiable Engineering Work}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Interactive Engineering Portfolio:} \href{https://portfolio-lathmoksh.vercel.app}{\underline{portfolio-lathmoksh.vercel.app}} $\vert$ \href{https://github.com/Lathmoksh/portfolio}{\underline{github.com/Lathmoksh/portfolio}} \\
+     \vspace{1pt}
+     Features live, verifiable engineering standards: \textbf{(1) 5-Step Deployment Runbook} (dependency checks, secret entropy, health probes), \textbf{(2) 3-Domain Root Cause Analysis (RCA) Matrix} (isolating OS/environment, database connectivity, and model inference defects), and \textbf{(3) Output Reconciliation Audit Logs} validating input aggregations and variance boundaries against production regressions.
+    }}
+\end{itemize}
+
+%-----------EXPERIENCE-----------
+\vspace{-12pt}
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Talencia Global}{Oct 2026 -- Present}
+      {SDE Intern -- Backend \& Database Engineering}{Noida, India}
+      \resumeItemListStart
+        \resumeItem{Engineered multi-tenant database architectures in PostgreSQL 16, establishing row-level security (RLS) policies, GiST exclusion constraints, and transactional data flows across applicant and employer workflows.}
+        \resumeItem{Structured 30 comprehensive technical engineering dossiers covering requirements analysis, entity lifecycle state machines, data dictionaries, volumetric profiles, and data privacy controls.}
+        \resumeItem{Authored automated SQL data-quality verification suites, validating schema constraints, referential integrity, and synthetic data seeding pipelines to prevent data drift prior to staging deployments.}
+        \resumeItem{Investigated application and data inconsistencies, isolating defect root causes across environment, schema, and API layers to ensure reliable pipeline execution.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ORUS Studio}{May 2026 -- Jul 2026}
+      {Machine Learning Intern -- Computer Vision \& Edge Optimization}{Noida, India}
+      \resumeItemListStart
+        \resumeItem{Designed and trained custom CNN pipelines (EfficientNet-B0 + OpenCV adaptive thresholding) for manufacturing defect identification, reaching \textbf{94.2\% classification accuracy} on real-world industrial spools.}
+        \resumeItem{Reduced model inference latency by \textbf{35\%} through architecture tuning, layer caching, and optimized batching pipelines, maximizing throughput on edge environments.}
+        \resumeItem{Packaged trained deep learning pipelines into containerized (Docker) microservices with reproducible deployment runbooks, healthcheck endpoints, and Git-based versioning for field engineering handovers.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\vspace{-12pt}
+\section{Selected Projects}
+    \resumeSubHeadingListStart
+
+      \resumeProjectHeading
+          {\textbf{AI-Powered ERP Intelligence Layer} $\vert$ \emph{Python, FastAPI, RAG, ChromaDB, Prophet, Docker, Redis, pytest}}{GitHub: \href{https://github.com/Lathmoksh/inventory-api}{\underline{Lathmoksh/inventory-api}}}
+          \resumeItemListStart
+            \resumeItem{Developed a production FastAPI microservice executing schema-grounded RAG vector retrieval and 7-day SKU demand forecasting with 95\% confidence intervals over multi-table ERP databases.}
+            \resumeItem{Built robust offline fallback with statistical exponential smoothing, deterministic intent heuristics, and automated anomaly flagging (+45\% rep variance audit) without external API dependencies.}
+            \resumeItem{Achieved \textbf{$<$200ms retrieval latency} and guaranteed zero regression across \textbf{26/26 automated unit and end-to-end integration tests} (pytest); containerized via Docker and docker-compose.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{OMNI-Terminal Analytics Platform} $\vert$ \emph{Python, Django REST, Next.js, FinBERT, Time-Series, Microservices}}{GitHub: \href{https://github.com/Lathmoksh/OMNI-Terminal}{\underline{Lathmoksh/OMNI-Terminal}}}
+          \resumeItemListStart
+            \resumeItem{Engineered a financial analytics platform integrating live market data APIs, FinBERT news sentiment scoring, and time-series indicators across a decoupled Next.js + Django REST worker architecture.}
+            \resumeItem{Decoupled compute-intensive ML inference into asynchronous background workers, maintaining sub-second frontend response times and reliable model caching.}
+          \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\vspace{-12pt}
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {JSS Academy of Technical Education}{2023 -- 2027}
+      {Bachelor of Technology in Computer Science and Engineering (AI \& ML) $\vert$ \textbf{CGPA: 8.45 / 10}}{Noida, India}
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\vspace{-12pt}
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     Data Warehousing (GeeksforGeeks) $\vert$ Data Structures \& Algorithms (CodeHelp) $\vert$ Complete Data Science Masterclass
+    }}
+\end{itemize}
+
+\end{document}
