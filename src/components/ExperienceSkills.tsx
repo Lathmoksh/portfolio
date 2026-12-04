@@ -49,17 +49,33 @@ export const ExperienceSkills: React.FC = () => {
             ))}
           </div>
 
-          {/* Education Card */}
-          <div className="mt-4 p-4 rounded-lg border border-[#E5E0D5] bg-[#FCFBF9] shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-            <div>
-              <div className="text-[11px] font-mono uppercase tracking-wider text-[#6E695E]">Education</div>
-              <h4 className="text-sm sm:text-base font-bold text-[#181715] mt-0.5">{personalInfo.education.degree}</h4>
-              <div className="text-xs text-[#5A544A]">{personalInfo.education.college}</div>
+          {/* Education & Certifications Card */}
+          <div className="mt-4 p-4 sm:p-5 rounded-lg border border-[#E5E0D5] bg-[#FCFBF9] shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div>
+                <div className="text-[11px] font-mono uppercase tracking-wider text-[#6E695E]">Education</div>
+                <h4 className="text-sm sm:text-base font-bold text-[#181715] mt-0.5">{personalInfo.education.degree}</h4>
+                <div className="text-xs text-[#5A544A]">{personalInfo.education.college}</div>
+              </div>
+              <div className="flex items-center gap-3 text-xs font-mono shrink-0">
+                <span className="text-[#181715] font-semibold">CGPA: {personalInfo.education.cgpa}</span>
+                <span className="text-[#D5CFC2]">|</span>
+                <span className="text-[#6E695E]">{personalInfo.education.period}</span>
+              </div>
             </div>
-            <div className="flex items-center gap-3 text-xs font-mono shrink-0">
-              <span className="text-[#181715] font-semibold">CGPA: {personalInfo.education.cgpa}</span>
-              <span className="text-[#D5CFC2]">|</span>
-              <span className="text-[#6E695E]">{personalInfo.education.period}</span>
+
+            <div className="mt-3.5 pt-3 border-t border-[#EFECE3] flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-[#5A544A]">
+              <span className="text-[11px] font-mono uppercase tracking-wider text-[#6E695E] font-semibold">
+                Certifications:
+              </span>
+              {personalInfo.certifications.map((cert, cIdx) => (
+                <React.Fragment key={cert}>
+                  <span>{cert}</span>
+                  {cIdx < personalInfo.certifications.length - 1 && (
+                    <span className="text-[#D5CFC2]">·</span>
+                  )}
+                </React.Fragment>
+              ))}
             </div>
           </div>
         </div>
@@ -71,11 +87,11 @@ export const ExperienceSkills: React.FC = () => {
               Capabilities
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#181715] tracking-tight">
-              Skills & Technologies
+              Skills &amp; Technologies
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
             {skillCategories.map((cat, idx) => (
               <div
                 key={idx}

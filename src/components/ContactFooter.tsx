@@ -29,7 +29,7 @@ export const ContactFooter: React.FC = () => {
               Get in touch
             </h2>
             <p className="mt-1.5 text-xs sm:text-sm text-[#3C3933] leading-relaxed font-normal">
-              I am open to discussions regarding software engineering roles, enterprise data systems, and machine learning deployments. Feel free to reach out directly.
+              I am open to software development, AI/ML engineering, test automation, and systems internships or full-time roles. Feel free to reach out directly.
             </p>
 
             {/* Direct Contact Actions */}

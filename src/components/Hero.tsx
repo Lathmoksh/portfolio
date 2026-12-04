@@ -6,21 +6,21 @@ export const Hero: React.FC = () => {
   const domains = [
     {
       index: "01",
-      title: "BACKEND & SERVICES",
-      tech: "FastAPI, PostgreSQL 16, Redis Cache, Docker",
-      summary: "Microservices, schema validation & deterministic fallbacks"
+      title: "AI & ML SYSTEMS",
+      tech: "Python, PyTorch, OpenCV, RAG (ChromaDB), Prophet",
+      summary: "Model evaluation, prompt engineering, computer vision & offline fallbacks"
     },
     {
       index: "02",
-      title: "MACHINE LEARNING",
-      tech: "PyTorch, ChromaDB RAG, Prophet, OpenCV",
-      summary: "Enterprise RAG, time-series forecasting & edge CV"
+      title: "TESTING, QA & ENVIRONMENTS",
+      tech: "Pytest (26/26), SDLC/STLC, Docker, Windows & Linux",
+      summary: "Automated unit & E2E testing, test environment setup & deployment runbooks"
     },
     {
       index: "03",
-      title: "DATA & RELIABILITY",
-      tech: "Row-Level Security, 26/26 Pytest Suites",
-      summary: "Data dictionaries, strict schemas & deployment runbooks"
+      title: "DATABASES, NETWORKING & SECURITY",
+      tech: "PostgreSQL, TCP/IP & REST, Row-Level Security, Auth Testing",
+      summary: "SQL data-quality validation, privacy controls & root cause troubleshooting"
     }
   ];
 
@@ -37,7 +37,7 @@ export const Hero: React.FC = () => {
             {/* Availability Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium text-[#413D34] bg-[#EAE6DC] border border-[#DDD7CA] mb-5">
               <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-              Available for Full-time Roles · {personalInfo.location}
+              Open to Internships &amp; Full-time Roles · {personalInfo.location}
             </div>
 
             {/* Name & Title */}
@@ -45,17 +45,16 @@ export const Hero: React.FC = () => {
               {personalInfo.name}
             </h1>
             <p className="text-lg sm:text-xl font-normal text-[#5A544A] mt-2">
-              Software & Machine Learning Systems Engineer
+              {personalInfo.subtitle}
             </p>
 
             {/* Breathable Narrative */}
             <div className="mt-5 space-y-3 text-base text-[#3C3933] leading-relaxed font-normal">
               <p>
-                I build reliable backend architectures, data pipelines, and production machine learning systems.
-                My work centers on schema integrity, reproducible ML evaluation, and zero-downtime microservices.
+                Final-year B.Tech CSE (AI &amp; ML) student developing and deploying AI-driven software systems involving computer vision, RAG/LLM applications, and forecasting—grounded in automated testing, database validation, and responsible AI practices.
               </p>
               <p className="text-sm text-[#5A544A]">
-                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (database systems & data pipelines); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (35% latency reduction & containerized inference).
+                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (automated SQL data-quality suites &amp; PostgreSQL RLS); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (Dockerized CV pipelines &amp; 35% latency reduction).
               </p>
             </div>
 
@@ -125,10 +124,10 @@ export const Hero: React.FC = () => {
 
           </div>
 
-          {/* Right Column (5 cols): Airy, Open-Air System Domains (No Heavy Box) */}
+          {/* Right Column (5 cols): Airy, Open-Air Core Domains */}
           <div className="lg:col-span-5 lg:border-l lg:border-[#E5E0D5] lg:pl-10">
             <div className="text-xs font-mono font-medium text-[#7A7468] uppercase tracking-wider mb-5">
-              System & ML Domains
+              Core Engineering Domains
             </div>
 
             <div className="space-y-6">
@@ -150,10 +149,10 @@ export const Hero: React.FC = () => {
             {/* Quick Experience & Education Footnote */}
             <div className="mt-8 pt-5 border-t border-[#E5E0D5] text-[11px] font-mono text-[#6E695E] space-y-1">
               <div>
-                <span className="text-[#181715] font-semibold">B.Tech CSE (AI & ML)</span> · JSSATE (8.45 CGPA)
+                <span className="text-[#181715] font-semibold">B.Tech CSE (AI &amp; ML)</span> · JSSATE (8.45 CGPA)
               </div>
               <div>
-                <span className="text-emerald-700 font-medium">● 26 pytest suites passing</span> · Containerized runbooks
+                <span className="text-emerald-700 font-medium">● 26 pytest suites passing</span> · SDLC/STLC &amp; Docker runbooks
               </div>
             </div>
 

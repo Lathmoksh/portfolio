@@ -27,7 +27,7 @@ export const EngineeringPractices: React.FC = () => {
               Engineering Practices
             </h2>
             <p className="mt-1 text-sm text-[#3C3933] max-w-xl">
-              Operational deployment runbooks, structured root cause analysis, and output validation methods for production stability.
+              Test environment setup checklists, 5-layer root cause triage, and automated output verification aligned with SDLC/STLC quality standards.
             </p>
           </div>
 
@@ -41,7 +41,7 @@ export const EngineeringPractices: React.FC = () => {
                   : 'text-[#5A544A] hover:text-[#181715]'
               }`}
             >
-              1. Runbook (SOP)
+              1. Env Setup (SOP)
             </button>
             <button
               onClick={() => setActiveTab('rca')}
@@ -72,10 +72,10 @@ export const EngineeringPractices: React.FC = () => {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3.5 border-b border-[#E5E0D5]">
               <div>
                 <h3 className="text-base font-bold text-[#181715]">
-                  Microservice Deployment Runbook (Standard Operating Procedure)
+                  Environment Configuration &amp; STLC Verification Runbook
                 </h3>
                 <p className="text-xs text-[#6E695E] mt-0.5">
-                  Step-by-step staging and validation protocol for containerized Python/FastAPI microservices.
+                  Step-by-step installation, environment setup, and automated QA protocol for Python/FastAPI applications.
                 </p>
               </div>
               <div className="text-[11px] font-mono text-[#5A544A] px-2 py-0.5 bg-[#EFECE3] border border-[#E5E0D5] rounded self-start sm:self-auto font-medium">
