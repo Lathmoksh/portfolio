@@ -6,21 +6,21 @@ export const Hero: React.FC = () => {
   const domains = [
     {
       index: "01",
-      title: "AI & ML SYSTEMS",
-      tech: "Python, PyTorch, OpenCV, RAG (ChromaDB), Prophet",
-      summary: "Model evaluation, prompt engineering, computer vision & offline fallbacks"
+      title: "GENERATIVE AI & RAG",
+      tech: "Python, RAG, ChromaDB, Context-Aware Retrieval, Memory",
+      summary: "Grounded ERP assistants, multi-turn conversation memory & sub-200ms vector search"
     },
     {
       index: "02",
-      title: "TESTING, QA & ENVIRONMENTS",
-      tech: "Pytest (26/26), SDLC/STLC, Docker, Windows & Linux",
-      summary: "Automated unit & E2E testing, test environment setup & deployment runbooks"
+      title: "ML, DEEP LEARNING & CV",
+      tech: "PyTorch, TensorFlow, Scikit-learn, CNNs, NLP, Prophet",
+      summary: "Custom CNN pipelines (94.2% accuracy), 35% latency cuts & time-series forecasting"
     },
     {
       index: "03",
-      title: "DATABASES, NETWORKING & SECURITY",
-      tech: "PostgreSQL, TCP/IP & REST, Row-Level Security, Auth Testing",
-      summary: "SQL data-quality validation, privacy controls & root cause troubleshooting"
+      title: "BACKEND, DATABASES & CLOUD",
+      tech: "Django, DRF, FastAPI, PostgreSQL, Redis, Docker, AWS",
+      summary: "Scalable REST APIs, database schema design, data consistency & Linux workflows"
     }
   ];
 
@@ -37,7 +37,7 @@ export const Hero: React.FC = () => {
             {/* Availability Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium text-[#413D34] bg-[#EAE6DC] border border-[#DDD7CA] mb-5">
               <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-              Open to Internships &amp; Full-time Roles · {personalInfo.location}
+              Open to Junior Trainer, Python &amp; AI/ML Roles · {personalInfo.location}
             </div>
 
             {/* Name & Title */}
@@ -51,10 +51,10 @@ export const Hero: React.FC = () => {
             {/* Breathable Narrative */}
             <div className="mt-5 space-y-3 text-base text-[#3C3933] leading-relaxed font-normal">
               <p>
-                Final-year B.Tech CSE (AI &amp; ML) student developing and deploying AI-driven software systems involving computer vision, RAG/LLM applications, and forecasting—grounded in automated testing, database validation, and responsible AI practices.
+                B.Tech CSE (AI &amp; ML) student with strong Python, Data Structures &amp; Algorithms, and database fundamentals—plus hands-on experience building a Generative AI assistant using Retrieval-Augmented Generation (RAG), CNN-based ML models, and Django/FastAPI backends.
               </p>
               <p className="text-sm text-[#5A544A]">
-                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (automated SQL data-quality suites &amp; PostgreSQL RLS); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (Dockerized CV pipelines &amp; 35% latency reduction).
+                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (job-portal database layer &amp; backend data flows); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (custom CNNs with 94.2% accuracy &amp; 35% latency cut). Keen to teach, explain technical concepts clearly, and support hands-on Python labs.
               </p>
             </div>
 
@@ -120,6 +120,30 @@ export const Hero: React.FC = () => {
                 <Mail className="w-3.5 h-3.5" />
                 {personalInfo.email}
               </a>
+
+              <span className="text-[#D5CFC2]">·</span>
+
+              <a
+                href={personalInfo.kaggle}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#181715] hover:underline"
+              >
+                Kaggle
+                <ArrowUpRight className="w-3 h-3 text-[#8A8477]" />
+              </a>
+
+              <span className="text-[#D5CFC2]">·</span>
+
+              <a
+                href={personalInfo.leetcode}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#181715] hover:underline"
+              >
+                LeetCode
+                <ArrowUpRight className="w-3 h-3 text-[#8A8477]" />
+              </a>
             </div>
 
           </div>
@@ -149,10 +173,10 @@ export const Hero: React.FC = () => {
             {/* Quick Experience & Education Footnote */}
             <div className="mt-8 pt-5 border-t border-[#E5E0D5] text-[11px] font-mono text-[#6E695E] space-y-1">
               <div>
-                <span className="text-[#181715] font-semibold">B.Tech CSE (AI &amp; ML)</span> · JSSATE (8.45 CGPA)
+                <span className="text-[#181715] font-semibold">B.Tech CSE (AI &amp; ML)</span> · JSSATE Noida (8.45 CGPA)
               </div>
               <div>
-                <span className="text-emerald-700 font-medium">● 26 pytest suites passing</span> · SDLC/STLC &amp; Docker runbooks
+                <span className="text-emerald-700 font-medium">● Sub-200ms RAG</span> · 94.2% CNN · 50+ Live Data Streams
               </div>
             </div>
 

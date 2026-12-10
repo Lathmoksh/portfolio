@@ -29,7 +29,7 @@ export const ContactFooter: React.FC = () => {
               Get in touch
             </h2>
             <p className="mt-1.5 text-xs sm:text-sm text-[#3C3933] leading-relaxed font-normal">
-              I am open to software development, AI/ML engineering, test automation, and systems internships or full-time roles. Feel free to reach out directly.
+              I am open to Junior Trainer, Python, Generative AI (RAG), Machine Learning, and backend engineering roles or internships. Feel free to reach out directly.
             </p>
 
             {/* Direct Contact Actions */}
@@ -61,7 +61,7 @@ export const ContactFooter: React.FC = () => {
             </div>
 
             <div className="mt-4 text-xs font-mono text-[#6E695E]">
-              Email: {personalInfo.email} · Location: {personalInfo.location}
+              Email: {personalInfo.email} · Phone: {personalInfo.phone} · Location: {personalInfo.location}
             </div>
           </div>
         </div>
@@ -88,6 +88,22 @@ export const ContactFooter: React.FC = () => {
               className="hover:text-[#181715] transition-colors"
             >
               LinkedIn
+            </a>
+            <a
+              href={personalInfo.kaggle}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#181715] transition-colors"
+            >
+              Kaggle
+            </a>
+            <a
+              href={personalInfo.leetcode}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#181715] transition-colors"
+            >
+              LeetCode
             </a>
             <button
               onClick={scrollToTop}
