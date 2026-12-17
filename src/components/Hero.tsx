@@ -6,21 +6,21 @@ export const Hero: React.FC = () => {
   const domains = [
     {
       index: "01",
-      title: "GENERATIVE AI & RAG",
-      tech: "Python, RAG, ChromaDB, Context-Aware Retrieval, Memory",
-      summary: "Grounded ERP assistants, multi-turn conversation memory & sub-200ms vector search"
+      title: "MODEL TRAINING & EVALUATION",
+      tech: "PyTorch, TensorFlow, Scikit-learn, XGBoost, Tuning, Versioning",
+      summary: "End-to-end training pipelines, validation, evaluation & inference optimization"
     },
     {
       index: "02",
-      title: "ML, DEEP LEARNING & CV",
-      tech: "PyTorch, TensorFlow, Scikit-learn, CNNs, NLP, Prophet",
-      summary: "Custom CNN pipelines (94.2% accuracy), 35% latency cuts & time-series forecasting"
+      title: "LLMs, GENAI & FORECASTING",
+      tech: "Python, RAG, ChromaDB, Context-Aware Retrieval, Memory, Prophet",
+      summary: "Sub-200ms multi-turn RAG assistants, demand forecasting (91.5%) & NLP"
     },
     {
       index: "03",
-      title: "BACKEND, DATABASES & CLOUD",
-      tech: "Django, DRF, FastAPI, PostgreSQL, Redis, Docker, AWS",
-      summary: "Scalable REST APIs, database schema design, data consistency & Linux workflows"
+      title: "COMPUTER VISION & BACKEND",
+      tech: "Custom CNNs, FastAPI, Django, PostgreSQL, Redis, Docker, AWS",
+      summary: "94.2% CNN accuracy, 35% latency cuts & Dockerized microservice APIs"
     }
   ];
 
@@ -37,7 +37,7 @@ export const Hero: React.FC = () => {
             {/* Availability Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium text-[#413D34] bg-[#EAE6DC] border border-[#DDD7CA] mb-5">
               <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-              Open to Junior Trainer, Python &amp; AI/ML Roles · {personalInfo.location}
+              Open to AI/ML, LLM &amp; Backend Engineering Roles · {personalInfo.location}
             </div>
 
             {/* Name & Title */}
@@ -51,10 +51,10 @@ export const Hero: React.FC = () => {
             {/* Breathable Narrative */}
             <div className="mt-5 space-y-3 text-base text-[#3C3933] leading-relaxed font-normal">
               <p>
-                B.Tech CSE (AI &amp; ML) student with strong Python, Data Structures &amp; Algorithms, and database fundamentals—plus hands-on experience building a Generative AI assistant using Retrieval-Augmented Generation (RAG), CNN-based ML models, and Django/FastAPI backends.
+                AI/ML engineer (B.Tech CSE, AI &amp; ML, CGPA 8.45) who trains and evaluates models end to end, from data pipelines and tuning to measurable accuracy and latency gains.
               </p>
               <p className="text-sm text-[#5A544A]">
-                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (job-portal database layer &amp; backend data flows); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (custom CNNs with 94.2% accuracy &amp; 35% latency cut). Keen to teach, explain technical concepts clearly, and support hands-on Python labs.
+                Trained custom CNNs to 94.2% accuracy and cut inference latency by 35% at <span className="font-semibold text-[#181715]">ORUS Studio</span>; built a sub-200ms RAG assistant and forecasting pipelines with quantified results, and currently own the database layer at <span className="font-semibold text-[#181715]">Talencia Global</span>. Looking to apply this experimental rigor to LLM training and evaluation.
               </p>
             </div>
 
@@ -176,7 +176,7 @@ export const Hero: React.FC = () => {
                 <span className="text-[#181715] font-semibold">B.Tech CSE (AI &amp; ML)</span> · JSSATE Noida (8.45 CGPA)
               </div>
               <div>
-                <span className="text-emerald-700 font-medium">● Sub-200ms RAG</span> · 94.2% CNN · 50+ Live Data Streams
+                <span className="text-emerald-700 font-medium">● 94.2% CNN · 35% Latency Cut</span> · Sub-200ms RAG · 91.5% Prophet
               </div>
             </div>
 
