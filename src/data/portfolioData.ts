@@ -31,9 +31,9 @@ export interface RcaDomain {
 
 export const personalInfo = {
   name: "Moksh Lath",
-  title: "ML Engineer · Model Training & CV",
-  subtitle: "Machine Learning Engineer | Model Training & Evaluation | Computer Vision",
-  tagline: "AI/ML engineer (B.Tech CSE, AI & ML, CGPA 8.45) who trains and evaluates models end to end, from data pipelines and tuning to measurable accuracy and latency gains. Looking to apply this experimental rigor to LLM training and evaluation.",
+  title: "Software & AI/ML Engineer",
+  subtitle: "Software Engineer | AI/ML | Python | Testing & Automation",
+  tagline: "B.Tech CSE (AI & ML, CGPA 8.45) student with internship experience in backend/database engineering and machine learning. Skilled in Python, SQL/PostgreSQL, REST APIs (Django, FastAPI), computer vision, RAG applications and automated testing (Pytest).",
   location: "Delhi NCR / Noida, India",
   phone: "+91 6392115469",
   email: "lath.kesavlath.kesav@gmail.com",
@@ -56,34 +56,33 @@ export const personalInfo = {
 };
 
 export const coreMetrics = [
-  { value: "94.2%", label: "CNN Classification Accuracy", subtext: "Custom CNN models for CLI Tips identification" },
-  { value: "35%", label: "Inference Latency Cut", subtext: "Hyperparameter tuning & architecture optimization" },
-  { value: "< 200ms", label: "RAG Response Latency", subtext: "ChromaDB retrieval with conversation memory" },
-  { value: "91.5%", label: "Forecast Accuracy", subtext: "Prophet demand-forecasting & anomaly pipelines" }
+  { value: "94.2%", label: "CNN Classification Accuracy", subtext: "EfficientNet-B0 + OpenCV on industrial data" },
+  { value: "35%", label: "Inference Latency Cut", subtext: "Tuning, caching & batching optimization" },
+  { value: "< 200ms", label: "RAG Retrieval Latency", subtext: "ChromaDB retrieval with conversation memory" },
+  { value: "26 / 26", label: "Automated Tests", subtext: "Unit & E2E Pytest suites passing" }
 ];
 
 export const projects: Project[] = [
   {
     id: "inventory-api",
-    title: "AI-Powered ERP Intelligence Layer (RAG)",
+    title: "AI-Powered ERP Intelligence Layer",
     category: "AI & Backend Systems",
-    subtitle: "ChromaDB RAG assistant, conversation memory, Prophet forecasting & Docker",
-    description: "A Generative AI assistant for ERP data using Retrieval-Augmented Generation (RAG) over a ChromaDB vector store, paired with multi-turn conversation memory, Prophet demand-forecasting pipelines, and real-time anomaly detection.",
-    problem: "Enterprise teams face delays querying relational ERP schemas, while multi-turn operational queries require grounded vector retrieval, low latency, and reliable forecasting and anomaly detection.",
-    solution: "Built a Django/FastAPI Generative AI assistant retrieving context from ChromaDB with conversation memory for sub-200 ms multi-turn queries, alongside Prophet forecasting (91.5% accuracy) and Dockerized services.",
+    subtitle: "LLM-powered RAG assistant, Prophet forecasting & 26 automated Pytest suites",
+    description: "An LLM-powered ERP assistant using Retrieval-Augmented Generation (RAG) with ChromaDB retrieval and conversation memory, answering natural-language queries on inventory, orders and 7-day demand forecasts with sub-200 ms retrieval latency and 26 automated unit/E2E tests.",
+    problem: "Enterprise teams face delays querying relational ERP schemas, while ungrounded LLM prompts risk inaccurate answers, authentication gaps, and failures when external APIs are unavailable.",
+    solution: "Built an LLM-powered ERP assistant using ChromaDB RAG retrieval and conversation memory for sub-200 ms latency, paired with 26 Pytest unit/E2E tests, Prophet demand forecasting (91.5% accuracy), deterministic offline fallbacks, and Dockerized services.",
     highlights: [
-      "Built a Generative AI assistant for ERP data using Retrieval-Augmented Generation (RAG): relevant context is retrieved from a ChromaDB vector store and used to generate grounded answers to user queries",
-      "Added conversation memory and context-aware retrieval for multi-turn queries, achieving sub-200 ms response latency",
-      "Developed demand-forecasting pipelines with Prophet (91.5% accuracy) and automated real-time anomaly detection on manufacturing data",
-      "Containerized the Django and FastAPI backend services with Docker for scalable deployment"
+      "Built an LLM-powered ERP assistant using Retrieval-Augmented Generation (RAG) with ChromaDB retrieval and conversation memory, answering natural-language queries on inventory, orders and 7-day demand forecasts with sub-200 ms retrieval latency",
+      "Validated the application with 26 automated unit and end-to-end tests (Pytest) covering authentication, schema validation, retrieval latency and forecast bounds",
+      "Developed Prophet demand-forecasting pipelines (91.5% accuracy), real-time anomaly detection and deterministic offline fallbacks; containerized services with Docker"
     ],
     metrics: [
-      { label: "Response Latency", value: "< 200ms" },
+      { label: "Retrieval Latency", value: "< 200ms" },
+      { label: "Automated Tests", value: "26 / 26 Pytest" },
       { label: "Prophet Accuracy", value: "91.5%" },
-      { label: "Retrieval Mode", value: "Multi-Turn RAG" },
       { label: "Deployment", value: "Dockerized" }
     ],
-    tags: ["Python", "Django", "FastAPI", "RAG", "ChromaDB", "Prophet", "Docker"],
+    tags: ["Python", "Django", "FastAPI", "RAG", "ChromaDB", "Prophet", "Pytest", "Docker"],
     githubUrl: "https://github.com/Lathmoksh/inventory-api"
   },
   {
@@ -113,45 +112,43 @@ export const projects: Project[] = [
     id: "omni-terminal",
     title: "OMNI-Terminal – AI Financial Analytics Platform",
     category: "Financial Analytics & APIs",
-    subtitle: "XGBoost stock forecasting, NLP sentiment analysis & 50+ real-time Django REST streams",
-    description: "AI financial analytics platform combining XGBoost-based ML forecasting, NLP sentiment analysis, and technical indicators into a multi-model analytics workflow backed by Django REST APIs and Tailwind CSS.",
-    problem: "Financial and quantitative workflows need unified analytics across live market feeds, NLP news sentiment, and technical indicators without sacrificing API responsiveness.",
-    solution: "Combined XGBoost-based ML forecasting with technical indicators and an NLP sentiment-analysis layer into a cohesive workflow exposed through Django REST APIs serving 50+ real-time data streams with sub-second latency.",
+    subtitle: "XGBoost forecasting, NLP sentiment, 50+ Django REST streams, Redis & Next.js",
+    description: "AI financial analytics platform combining XGBoost forecasting, NLP sentiment analysis and technical indicators into a multi-model stock analytics workflow, backed by Django REST APIs, Redis caching, background workers and a decoupled Next.js + Tailwind CSS frontend.",
+    problem: "Financial and quantitative workflows need unified analytics across live market feeds, NLP sentiment, and technical indicators without sacrificing API responsiveness.",
+    solution: "Combined XGBoost forecasting, NLP sentiment analysis and technical indicators into a multi-model workflow exposed via Django REST APIs serving 50+ real-time data streams with sub-second processing latency, Redis caching and background workers behind a decoupled Next.js frontend.",
     highlights: [
-      "Combined XGBoost-based ML forecasting with technical indicators into a multi-model analytics workflow for stock analysis",
-      "Added an NLP sentiment-analysis layer so market sentiment is analysed alongside price-based signals",
-      "Built Django REST APIs serving 50+ real-time data streams with sub-second processing latency"
+      "Combined XGBoost forecasting, NLP sentiment analysis and technical indicators into a multi-model stock analytics workflow",
+      "Built Django REST APIs serving 50+ real-time data streams with sub-second processing latency, using Redis caching and background workers behind a decoupled Next.js frontend"
     ],
     metrics: [
       { label: "Real-Time Streams", value: "50+" },
       { label: "Processing Latency", value: "< 1 second" },
       { label: "Workflow", value: "XGBoost + NLP" },
-      { label: "Backend", value: "Django REST" }
+      { label: "Stack", value: "DRF + Redis + Next.js" }
     ],
-    tags: ["Python", "XGBoost", "NLP", "Time-Series Forecasting", "Django REST Framework", "Tailwind CSS"],
+    tags: ["Python", "Django REST Framework", "XGBoost", "NLP", "Next.js", "Redis", "Tailwind CSS"],
     githubUrl: "https://github.com/Lathmoksh/OMNI-Terminal"
   },
   {
     id: "prototype-pipeline",
     title: "Industrial CNN Vision & Microservice Pipeline",
     category: "Computer Vision & Edge",
-    subtitle: "Custom CNNs (94.2% accuracy), end-to-end Python pipelines & Dockerized microservices",
-    description: "End-to-end computer vision pipeline built with custom CNN models for real-world industrial classification, covering preprocessing, augmentation, training, validation, evaluation, and Dockerized microservice integration.",
-    problem: "Real-world industrial vision inspection requires high classification accuracy under varied visual conditions while keeping inference latency low enough for production microservices.",
-    solution: "Designed and trained custom CNN models (94.2% accuracy) with hyperparameter tuning and architecture optimization (cutting latency by 35%), packaged into Dockerized microservices with model versioning.",
+    subtitle: "EfficientNet-B0 + OpenCV (94.2% accuracy), 35% latency cut & Dockerized microservices",
+    description: "End-to-end computer vision pipeline built with custom CNN models (EfficientNet-B0) and OpenCV preprocessing for real-world industrial data, covering preprocessing, augmentation, training, validation, inference, health checks and Dockerized deployment runbooks.",
+    problem: "Real-world industrial vision inspection requires high classification accuracy under varied visual conditions while keeping inference latency low and reliable across production microservice deployments.",
+    solution: "Designed custom CNN models (EfficientNet-B0) with OpenCV preprocessing (94.2% accuracy), cut inference latency by 35% via hyperparameter tuning, architecture optimization, layer caching and batching, and deployed Dockerized microservices with health checks and runbooks.",
     highlights: [
-      "Designed and trained custom CNNs for CLI Tips identification, reaching 94.2% accuracy on real-world data by iterating on architecture and hyperparameters",
-      "Built versioned end-to-end pipelines covering preprocessing, augmentation, training, validation, evaluation, and inference",
-      "Cut inference latency by 35% and raised throughput through tuning and architecture optimization",
-      "Deployed models as Dockerized microservices with software engineers using Git-based workflows"
+      "Designed and trained custom CNN models (EfficientNet-B0) with an OpenCV preprocessing pipeline, reaching 94.2% classification accuracy on real-world industrial data; built end-to-end pipelines for preprocessing, augmentation, training, validation and inference",
+      "Cut inference latency by 35% and raised throughput through hyperparameter tuning, architecture optimization, layer caching and batching",
+      "Deployed Dockerized microservices with health checks and deployment runbooks, working with software engineers through Git-based workflows and model versioning"
     ],
     metrics: [
       { label: "Classification", value: "94.2% Accuracy" },
       { label: "Latency Cut", value: "35% Lower" },
-      { label: "Pipeline", value: "End-to-End Python" },
-      { label: "Deployment", value: "Docker + Git" }
+      { label: "Architecture", value: "EfficientNet-B0 + OpenCV" },
+      { label: "Deployment", value: "Docker + Runbooks" }
     ],
-    tags: ["PyTorch", "TensorFlow", "CNNs", "Computer Vision", "Docker", "Python"],
+    tags: ["PyTorch", "TensorFlow", "OpenCV", "EfficientNet-B0", "Docker", "Python"],
     githubUrl: "https://github.com/Lathmoksh/prototype_pipeline"
   }
 ];
@@ -261,50 +258,51 @@ export const experience = [
   {
     role: "SDE Intern",
     company: "Talencia Global",
-    period: "Oct 2026 – Present",
+    period: "October 2026 – Present",
     focus: "Backend & Database Engineering",
     achievements: [
-      "Own the database layer of a job-portal platform: schema design and backend data flows for job listings and application workflows.",
-      "Debug data-handling and application-logic issues, validating data consistency and reliable behavior."
+      "Engineered the PostgreSQL layer of a multi-tenant job-portal platform (job listings, application workflows) with row-level security, constraints and transactional integrity.",
+      "Developed automated SQL data-quality suites validating schema constraints, referential integrity and seed data before staging deployments.",
+      "Troubleshot staging and integration failures across application, database, API and deployment layers.",
+      "Authored 30 technical dossiers covering requirements, entity state machines, data dictionaries and privacy controls."
     ]
   },
   {
     role: "Machine Learning Intern",
     company: "ORUS Studio",
-    period: "May 2026 – Jul 2026",
+    period: "May 2026 – July 2026",
     focus: "Computer Vision / Deep Learning",
     achievements: [
-      "Designed and trained custom CNNs for CLI Tips identification, reaching 94.2% accuracy on real-world data by iterating on architecture and hyperparameters.",
-      "Built versioned end-to-end pipelines covering preprocessing, augmentation, training, validation, evaluation, and inference.",
-      "Cut inference latency by 35% and raised throughput through tuning and architecture optimization.",
-      "Deployed models as Dockerized microservices with software engineers using Git-based workflows."
+      "Designed and trained custom CNN models (EfficientNet-B0) with an OpenCV preprocessing pipeline, reaching 94.2% classification accuracy on real-world industrial data; built end-to-end pipelines for preprocessing, augmentation, training, validation and inference.",
+      "Cut inference latency by 35% and raised throughput through hyperparameter tuning, architecture optimization, layer caching and batching.",
+      "Deployed Dockerized microservices with health checks and deployment runbooks, working with software engineers through Git-based workflows and model versioning."
     ]
   }
 ];
 
 export const skillCategories = [
   {
-    name: "Model Training & Evaluation",
-    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "Hyperparameter Tuning", "Validation & Evaluation", "Inference Optimization", "Model Versioning"]
+    name: "Programming & Core CS",
+    skills: ["Python (primary)", "C++", "JavaScript", "SQL", "Bash", "Data Structures & Algorithms", "OOP", "Operating Systems", "Computer Networks"]
   },
   {
-    name: "LLMs & GenAI",
-    skills: ["Retrieval-Augmented Generation (RAG)", "ChromaDB", "Context-Aware Retrieval", "Conversation Memory"]
+    name: "AI & ML",
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "OpenCV", "CNNs", "Computer Vision", "NLP", "RAG", "ChromaDB", "Prophet", "Time-Series Forecasting", "Anomaly Detection", "Model Training & Evaluation"]
   },
   {
-    name: "Computer Vision & ML",
-    skills: ["Custom CNNs", "Computer Vision", "NLP", "Time-Series Forecasting (Prophet)", "Anomaly Detection"]
+    name: "Backend & APIs",
+    skills: ["Django", "Django REST Framework", "FastAPI", "Flask", "REST APIs", "Next.js", "Tailwind CSS"]
   },
   {
-    name: "Programming",
-    skills: ["Python (primary)", "C++", "SQL", "JavaScript", "OOP", "Data Structures & Algorithms"]
+    name: "Databases & Security",
+    skills: ["PostgreSQL", "SQL", "Redis", "ChromaDB", "Schema Design", "Row-Level Security", "DBMS"]
   },
   {
-    name: "Backend & Databases",
-    skills: ["FastAPI", "Django", "Django REST Framework", "PostgreSQL", "Redis", "ChromaDB", "Tailwind CSS"]
+    name: "Testing & QA",
+    skills: ["Pytest", "Selenium", "Playwright", "Unit & End-to-End Testing", "Test Automation", "API Testing", "Data Validation", "Root Cause Analysis", "SDLC/STLC"]
   },
   {
     name: "Tools & Cloud",
-    skills: ["Docker", "Git", "GitHub Actions", "AWS", "Linux"]
+    skills: ["Git", "GitHub Actions", "CI/CD", "Docker", "Docker Compose", "AWS", "Linux"]
   }
 ];

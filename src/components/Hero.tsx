@@ -6,21 +6,21 @@ export const Hero: React.FC = () => {
   const domains = [
     {
       index: "01",
-      title: "MODEL TRAINING & EVALUATION",
-      tech: "PyTorch, TensorFlow, Scikit-learn, XGBoost, Tuning, Versioning",
-      summary: "End-to-end training pipelines, validation, evaluation & inference optimization"
+      title: "AI / ML & COMPUTER VISION",
+      tech: "PyTorch, TensorFlow, XGBoost, OpenCV, RAG (ChromaDB), Prophet",
+      summary: "Custom CNNs (94.2% accuracy), 35% latency cuts & sub-200ms RAG retrieval"
     },
     {
       index: "02",
-      title: "LLMs, GENAI & FORECASTING",
-      tech: "Python, RAG, ChromaDB, Context-Aware Retrieval, Memory, Prophet",
-      summary: "Sub-200ms multi-turn RAG assistants, demand forecasting (91.5%) & NLP"
+      title: "BACKEND & DATABASES",
+      tech: "Python, Django, DRF, FastAPI, PostgreSQL, Redis, Row-Level Security",
+      summary: "Multi-tenant schemas, 50+ real-time REST streams & Next.js integration"
     },
     {
       index: "03",
-      title: "COMPUTER VISION & BACKEND",
-      tech: "Custom CNNs, FastAPI, Django, PostgreSQL, Redis, Docker, AWS",
-      summary: "94.2% CNN accuracy, 35% latency cuts & Dockerized microservice APIs"
+      title: "TESTING, QA & DEVOPS",
+      tech: "Pytest (26/26), Selenium, Playwright, Docker, CI/CD, Linux",
+      summary: "Automated unit & E2E tests, SQL data-quality suites & deployment runbooks"
     }
   ];
 
@@ -37,7 +37,7 @@ export const Hero: React.FC = () => {
             {/* Availability Pill */}
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono font-medium text-[#413D34] bg-[#EAE6DC] border border-[#DDD7CA] mb-5">
               <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-              Open to AI/ML, LLM &amp; Backend Engineering Roles · {personalInfo.location}
+              Open to Software, AI/ML &amp; Testing Roles · {personalInfo.location}
             </div>
 
             {/* Name & Title */}
@@ -51,10 +51,10 @@ export const Hero: React.FC = () => {
             {/* Breathable Narrative */}
             <div className="mt-5 space-y-3 text-base text-[#3C3933] leading-relaxed font-normal">
               <p>
-                AI/ML engineer (B.Tech CSE, AI &amp; ML, CGPA 8.45) who trains and evaluates models end to end, from data pipelines and tuning to measurable accuracy and latency gains.
+                B.Tech CSE (AI &amp; ML, CGPA 8.45) student with internship experience in backend/database engineering and machine learning—skilled in Python, SQL/PostgreSQL, REST APIs (Django, FastAPI), computer vision, RAG applications, and automated testing (Pytest).
               </p>
               <p className="text-sm text-[#5A544A]">
-                Trained custom CNNs to 94.2% accuracy and cut inference latency by 35% at <span className="font-semibold text-[#181715]">ORUS Studio</span>; built a sub-200ms RAG assistant and forecasting pipelines with quantified results, and currently own the database layer at <span className="font-semibold text-[#181715]">Talencia Global</span>. Looking to apply this experimental rigor to LLM training and evaluation.
+                Currently SDE Intern at <span className="font-semibold text-[#181715]">Talencia Global</span> (multi-tenant PostgreSQL RLS, SQL data-quality suites &amp; 30 technical dossiers); previously ML Intern at <span className="font-semibold text-[#181715]">ORUS Studio</span> (EfficientNet-B0 + OpenCV pipelines at 94.2% accuracy &amp; 35% lower latency).
               </p>
             </div>
 
@@ -176,7 +176,7 @@ export const Hero: React.FC = () => {
                 <span className="text-[#181715] font-semibold">B.Tech CSE (AI &amp; ML)</span> · JSSATE Noida (8.45 CGPA)
               </div>
               <div>
-                <span className="text-emerald-700 font-medium">● 94.2% CNN · 35% Latency Cut</span> · Sub-200ms RAG · 91.5% Prophet
+                <span className="text-emerald-700 font-medium">● 26/26 Pytest Suites</span> · 94.2% CNN · Sub-200ms RAG · 35% Latency Cut
               </div>
             </div>
 
